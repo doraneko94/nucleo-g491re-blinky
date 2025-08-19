@@ -1,0 +1,10 @@
+{
+    // 解析・チェックをこのターゲットで行う
+    "rust-analyzer.cargo.target": "thumbv7em-none-eabihf",
+  
+    // テスト・例・ベンチをまとめてビルドしない（test クレート要求を回避）
+    "rust-analyzer.cargo.allTargets": false,
+  
+    // お好み（省略可）: 保存時は clippy でチェック
+    "rust-analyzer.checkOnSave.command": "clippy"
+  }

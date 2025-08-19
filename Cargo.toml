@@ -1,0 +1,16 @@
+[package]
+name = "nucleo-g491re-blinky"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cortex-m = "0.7.7"
+cortex-m-rt = "0.7.5"
+embedded-hal = "1.0.0"
+panic-halt = "1.0.0"
+stm32g4xx-hal = { git = "https://github.com/stm32-rs/stm32g4xx-hal", rev = "c38187d506db183f10d06074a9d5126ba9cbe9e7", features = ["stm32g491", "rt"] }
+
+[profile.release]
+debug = 2
+codegen-units = 1
+lto = false
